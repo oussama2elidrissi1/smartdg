@@ -30,6 +30,10 @@
                 </header>
             @endif
 
+            @if (request()->routeIs('admin.internal-management.*'))
+                @include('admin.internal-management.partials.subnav')
+            @endif
+
             <!-- Page Content -->
             <main>
                 {{ $slot }}
